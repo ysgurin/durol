@@ -16,7 +16,7 @@ export default function Home() {
         <ServicesSection />
         <BreedingProtocol />
         <ProofGallery />
-        <ProfessionalsSection />
+        {/* <ProfessionalsSection /> */}
         <ContactSection />
       </main>
       <Footer />

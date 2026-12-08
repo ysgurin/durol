@@ -14,7 +14,9 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-slate-400">
-              Specialist cattle veterinary agency providing bovine artificial insemination, ultrasound pregnancy diagnostics, calving surgery, and herd immunization across Adamawa State, Nigeria.
+              Specialist cattle veterinary agency providing bovine artificial
+              insemination, ultrasound pregnancy diagnostics, calving surgery,
+              and herd immunization across Nigeria.
             </p>
           </div>
 
@@ -38,11 +40,11 @@ export default function Footer() {
                   Field Proof
                 </a>
               </li>
-              <li>
+              {/* <li>
                 <a href="#professionals" className="hover:text-white">
                   Team
                 </a>
-              </li>
+              </li> */}
               <li>
                 <a href="#contact" className="hover:text-white">
                   Contact
@@ -61,19 +63,15 @@ export default function Footer() {
                   href={`tel:${AGENCY_PROFILE.dispatchPhone.replace(/\s+/g, "")}`}
                   className="hover:text-white"
                 >
-                  {AGENCY_PROFILE.dispatchPhone} (Dispatch)
+                  {AGENCY_PROFILE.dispatchPhone} (Whatsapp)
                 </a>
               </li>
+
               <li>
                 <a
-                  href={`tel:${AGENCY_PROFILE.emergencyPhone.replace(/\s+/g, "")}`}
+                  href={`mailto:${AGENCY_PROFILE.generalEmail}`}
                   className="hover:text-white"
                 >
-                  {AGENCY_PROFILE.emergencyPhone} (24/7 Emergency)
-                </a>
-              </li>
-              <li>
-                <a href={`mailto:${AGENCY_PROFILE.generalEmail}`} className="hover:text-white">
                   {AGENCY_PROFILE.generalEmail}
                 </a>
               </li>
@@ -83,9 +81,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-slate-800 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center">
-          <p>
-            © 2026 {AGENCY_PROFILE.name} • Adamawa State, Nigeria.
-          </p>
+          <p>© 2026 {AGENCY_PROFILE.name} • Adamawa State, Nigeria.</p>
           <p>Languages: {AGENCY_PROFILE.languages.join(" • ")}</p>
         </div>
       </div>

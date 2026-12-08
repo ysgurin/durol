@@ -8,7 +8,7 @@ const NAV_LINKS = [
   { href: "#services", label: "Services" },
   { href: "#breeding", label: "Breeding" },
   { href: "#proof", label: "Field Proof" },
-  { href: "#professionals", label: "Team" },
+  // { href: "#professionals", label: "Team" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -25,7 +25,10 @@ export default function Navbar() {
           </span>
         </a>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary navigation">
+        <nav
+          className="hidden items-center gap-7 md:flex"
+          aria-label="Primary navigation"
+        >
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
@@ -42,7 +45,7 @@ export default function Navbar() {
             href="#contact"
             className="rounded-lg bg-green-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-green-800"
           >
-            Schedule Dispatch
+            Contact Us
           </a>
         </div>
 
@@ -56,8 +59,19 @@ export default function Navbar() {
           {mobileOpen ? (
             <CloseIcon className="h-5 w-5" />
           ) : (
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-5 w-5" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              className="h-5 w-5"
+              aria-hidden="true"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M4 7h16M4 12h16M4 17h16"
+              />
             </svg>
           )}
         </button>

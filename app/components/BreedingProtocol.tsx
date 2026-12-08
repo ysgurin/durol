@@ -17,18 +17,20 @@ const BREED_TARGETS = [
 
 export default function BreedingProtocol() {
   return (
-    <section id="breeding" className="border-b border-slate-200 bg-white py-16 md:py-20">
+    <section
+      id="breeding"
+      className="border-b border-slate-200 bg-white py-16 md:py-20"
+    >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
           <div className="lg:col-span-5">
-            <p className="text-xs font-semibold tracking-wider text-green-700 uppercase">
-              Breeding &amp; Genetics Program
-            </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-              From Estrus Synchronization to Verified Calf Delivery
+              Breeding &amp; Genetics Program{" "}
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
-              Planned cow breeding eliminates guesswork, shortens unproductive dry periods, and upgrades herd genetics without risking sexually transmitted infections from unscreened bulls.
+              Planned cow breeding eliminates guesswork, shortens unproductive
+              dry periods, and upgrades herd genetics without risking sexually
+              transmitted infections from unscreened bulls.
             </p>
 
             <div className="mt-8 border-t border-slate-200 pt-6">
@@ -38,8 +40,12 @@ export default function BreedingProtocol() {
               <dl className="mt-4 space-y-4">
                 {BREED_TARGETS.map((breed) => (
                   <div key={breed.name}>
-                    <dt className="text-sm font-semibold text-slate-800">{breed.name}</dt>
-                    <dd className="mt-0.5 text-xs leading-relaxed text-slate-600">{breed.note}</dd>
+                    <dt className="text-sm font-semibold text-slate-800">
+                      {breed.name}
+                    </dt>
+                    <dd className="mt-0.5 text-xs leading-relaxed text-slate-600">
+                      {breed.note}
+                    </dd>
                   </div>
                 ))}
               </dl>
@@ -58,7 +64,9 @@ export default function BreedingProtocol() {
                 <h3 className="mt-2 text-base font-semibold text-slate-900">
                   {item.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">{item.detail}</p>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                  {item.detail}
+                </p>
               </div>
             ))}
           </div>

@@ -29,29 +29,39 @@ export default function ProofGallery() {
   }, [selectedItem]);
 
   const videoItems = PROOF_ITEMS.filter(
-    (item) => item.type === "video" && (activeFilter === "all" || activeFilter === "video")
+    (item) =>
+      item.type === "video" &&
+      (activeFilter === "all" || activeFilter === "video"),
   );
   const imageItems = PROOF_ITEMS.filter(
-    (item) => item.type === "image" && (activeFilter === "all" || activeFilter === "image")
+    (item) =>
+      item.type === "image" &&
+      (activeFilter === "all" || activeFilter === "image"),
   );
 
   return (
-    <section id="proof" className="border-b border-slate-200 bg-slate-50 py-16 md:py-20">
+    <section
+      id="proof"
+      className="border-b border-slate-200 bg-slate-50 py-16 md:py-20"
+    >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold tracking-wider text-green-700 uppercase">
-              Field Documentation
-            </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
               Verified Breeding &amp; Herd Outcomes
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">
-              Documented field interventions across Adamawa State covering ultrasound pregnancy scans, cleared breeding bulls, synchronized calving results, and herd vaccination drives.
+              Documented field interventions across covering ultrasound
+              pregnancy scans, cleared breeding bulls, synchronized calving
+              results, and herd vaccination drives.
             </p>
           </div>
 
-          <div className="inline-flex rounded-lg border border-slate-200 bg-white p-1" role="tablist" aria-label="Filter field documentation">
+          <div
+            className="inline-flex rounded-lg border border-slate-200 bg-white p-1"
+            role="tablist"
+            aria-label="Filter field documentation"
+          >
             {FILTERS.map((filter) => {
               const active = activeFilter === filter.id;
               return (
@@ -101,7 +111,9 @@ export default function ProofGallery() {
                   <h3 className="mt-1.5 text-base font-semibold text-slate-900">
                     {item.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">{item.summary}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                    {item.summary}
+                  </p>
                   <p className="mt-3 text-xs text-slate-500">
                     {item.leadSpecialist} • {item.breed}
                   </p>
@@ -140,7 +152,9 @@ export default function ProofGallery() {
                   <h3 className="mt-1.5 text-base font-semibold text-slate-900">
                     {item.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">{item.summary}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                    {item.summary}
+                  </p>
                   <p className="mt-3 text-xs text-slate-500">
                     {item.leadSpecialist} • {item.breed}
                   </p>
@@ -188,12 +202,18 @@ export default function ProofGallery() {
             </div>
 
             <div className="p-6">
-              <h3 id="proof-modal-title" className="text-lg font-semibold text-slate-900">
+              <h3
+                id="proof-modal-title"
+                className="text-lg font-semibold text-slate-900"
+              >
                 {selectedItem.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-slate-600">{selectedItem.summary}</p>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                {selectedItem.summary}
+              </p>
               <p className="mt-4 text-xs font-medium text-slate-500">
-                Lead: {selectedItem.leadSpecialist} • Breed: {selectedItem.breed} • Outcome: {selectedItem.outcome}
+                Lead: {selectedItem.leadSpecialist} • Breed:{" "}
+                {selectedItem.breed} • Outcome: {selectedItem.outcome}
               </p>
             </div>
           </div>

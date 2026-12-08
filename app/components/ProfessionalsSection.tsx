@@ -4,7 +4,10 @@ import { MailIcon, PhoneIcon } from "./Icons";
 
 export default function ProfessionalsSection() {
   return (
-    <section id="professionals" className="border-b border-slate-200 bg-white py-16 md:py-20">
+    <section
+      id="professionals"
+      className="border-b border-slate-200 bg-white py-16 md:py-20"
+    >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <p className="text-xs font-semibold tracking-wider text-green-700 uppercase">
@@ -14,7 +17,8 @@ export default function ProfessionalsSection() {
             Meet Our Livestock Professionals
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">
-            Book through our central dispatch desk or contact a specialist directly for follow-up herd care across Adamawa State.
+            Book through our central dispatch desk or contact a specialist
+            directly for follow-up herd care across.
           </p>
         </div>
 
@@ -36,10 +40,16 @@ export default function ProfessionalsSection() {
 
               <div className="flex flex-1 flex-col justify-between p-5">
                 <div>
-                  <p className="text-xs font-semibold text-green-700">{person.role}</p>
-                  <h3 className="mt-1 text-lg font-semibold text-slate-900">{person.name}</h3>
+                  <p className="text-xs font-semibold text-green-700">
+                    {person.role}
+                  </p>
+                  <h3 className="mt-1 text-lg font-semibold text-slate-900">
+                    {person.name}
+                  </h3>
                   <p className="text-xs text-slate-500">{person.credentials}</p>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-600">{person.bio}</p>
+                  <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                    {person.bio}
+                  </p>
                 </div>
 
                 <div className="mt-4 space-y-1.5 border-t border-slate-100 pt-3.5 text-xs">
